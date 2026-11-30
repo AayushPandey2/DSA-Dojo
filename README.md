@@ -1,7 +1,5 @@
 <div align="center">
-
 <sub>データ構造とアルゴリズム &nbsp; / &nbsp; THE TRAINING ARC</sub>
-
 <br>
 
 # D S A : R I S E
